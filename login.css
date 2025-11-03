@@ -1,0 +1,109 @@
+/* === Font & Reset === */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* === Background === */
+body {
+  background: linear-gradient(135deg, #111 40%, #e63946);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* === Container === */
+.login-container {
+  background: #fff;
+  padding: 40px 50px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  width: 350px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.login-container:hover {
+  transform: translateY(-5px);
+}
+
+/* === Logo / Title === */
+.login-container h2 {
+  color: #e63946;
+  font-size: 1.8em;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.login-container p {
+  color: #555;
+  font-size: 0.9em;
+  margin-bottom: 30px;
+  letter-spacing: 0.5px;
+}
+
+/* === Input Fields === */
+.login-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 15px 0;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  transition: 0.3s;
+  font-size: 0.95em;
+}
+
+.login-container input:focus {
+  border-color: #e63946;
+  box-shadow: 0 0 5px rgba(230,57,70,0.4);
+  outline: none;
+}
+
+/* === Button === */
+.login-container button {
+  width: 100%;
+  background: #e63946;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login-container button:hover {
+  background: #c92e3a;
+  box-shadow: 0 0 10px rgba(230,57,70,0.5);
+}
+
+/* === Footer Text === */
+.footer-text {
+  margin-top: 20px;
+  font-size: 0.8em;
+  color: #777;
+}
+
+.footer-text a {
+  color: #e63946;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.footer-text a:hover {
+  text-decoration: underline;
+}
+
+/* === Responsive === */
+@media (max-width: 400px) {
+  .login-container {
+    width: 90%;
+    padding: 30px 25px;
+  }
+}
